@@ -1,0 +1,62 @@
+{
+  "id": "minimax-m2.7_4spark_nvfp4_vllm_tp4",
+  "model": "MiniMax-M2.7",
+  "params": "229B",
+  "intelligence_index": 26.4,
+  "device": "4× DGX Spark",
+  "quantization": "NVFP4",
+  "engine": "vLLM",
+  "mtp": false,
+  "mtp_k": null,
+  "tp": 4,
+  "notes": "",
+  "measured": "2026-07-07",
+  "sources": [],
+  "data_points": [
+    {
+      "c": 1,
+      "ttft_ms": 234.76,
+      "tps": 31.32
+    },
+    {
+      "c": 2,
+      "ttft_ms": 277.65,
+      "tps": 27.95
+    },
+    {
+      "c": 4,
+      "ttft_ms": 358.9,
+      "tps": 22.82
+    },
+    {
+      "c": 8,
+      "ttft_ms": 440.12,
+      "tps": 16.84
+    },
+    {
+      "c": 16,
+      "ttft_ms": 422.4,
+      "tps": 13.14
+    },
+    {
+      "c": 32,
+      "ttft_ms": 512.52,
+      "tps": 9.53
+    },
+    {
+      "c": 64,
+      "ttft_ms": 629.51,
+      "tps": 6.98
+    }
+  ],
+  "dp": null,
+  "pp": null,
+  "kv_bytes_per_token": 126976,
+  "kv_window_bytes": 0,
+  "kv_heads": 8,
+  "model_context_length": 204800,
+  "kv_replicated_bytes_per_token": 0,
+  "kv_state_bytes": 0,
+  "served_repo": "nvidia/MiniMax-M2.7-NVFP4",
+  "weights_gb": 139.89
+}

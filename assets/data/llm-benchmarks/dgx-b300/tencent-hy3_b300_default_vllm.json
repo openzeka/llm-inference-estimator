@@ -1,0 +1,62 @@
+{
+  "id": "tencent-hy3_b300_default_vllm",
+  "model": "Tencent-Hy3",
+  "params": "299B",
+  "intelligence_index": 32.5,
+  "device": "DGX B300",
+  "quantization": "BF16",
+  "engine": "vLLM",
+  "mtp": false,
+  "mtp_k": null,
+  "tp": 4,
+  "notes": "",
+  "measured": "2026-07-07",
+  "sources": [],
+  "data_points": [
+    {
+      "c": 1,
+      "ttft_ms": 36.61,
+      "tps": 155.28
+    },
+    {
+      "c": 2,
+      "ttft_ms": 42.93,
+      "tps": 96.71
+    },
+    {
+      "c": 4,
+      "ttft_ms": 51.46,
+      "tps": 106.84
+    },
+    {
+      "c": 8,
+      "ttft_ms": 64.11,
+      "tps": 84.96
+    },
+    {
+      "c": 16,
+      "ttft_ms": 102.87,
+      "tps": 66.53
+    },
+    {
+      "c": 32,
+      "ttft_ms": 100.06,
+      "tps": 50.08
+    },
+    {
+      "c": 64,
+      "ttft_ms": 106.25,
+      "tps": 41.61
+    }
+  ],
+  "dp": null,
+  "pp": null,
+  "kv_bytes_per_token": 163840,
+  "kv_window_bytes": 0,
+  "kv_heads": 8,
+  "model_context_length": 262144,
+  "kv_replicated_bytes_per_token": 0,
+  "kv_state_bytes": 0,
+  "served_repo": "tencent/Hy3",
+  "weights_gb": 597.58
+}

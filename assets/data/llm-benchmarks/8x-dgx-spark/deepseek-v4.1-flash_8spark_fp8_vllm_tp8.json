@@ -1,0 +1,47 @@
+{
+  "id": "deepseek-v4.1-flash_8spark_fp8_vllm_tp8",
+  "model": "DeepSeek-V4.1-Flash",
+  "params": "763B",
+  "intelligence_index": 56.8,
+  "device": "8× DGX Spark",
+  "quantization": "FP8",
+  "engine": "vLLM",
+  "mtp": true,
+  "mtp_k": 5,
+  "tp": 8,
+  "notes": "DSpark k=5, 300K context, Engram in memory (stock vLLM). Model: deepseek-ai/DeepSeek-V4.1-Flash",
+  "measured": "2026-09-16",
+  "sources": [],
+  "data_points": [
+    {
+      "c": 1,
+      "ttft_ms": 213.19,
+      "tps": 37.5
+    },
+    {
+      "c": 2,
+      "ttft_ms": 279.55,
+      "tps": 29.52
+    },
+    {
+      "c": 4,
+      "ttft_ms": 370.36,
+      "tps": 20.76
+    },
+    {
+      "c": 8,
+      "ttft_ms": 488.22,
+      "tps": 14.06
+    }
+  ],
+  "dp": null,
+  "pp": null,
+  "kv_bytes_per_token": 1600,
+  "kv_window_bytes": 2621440,
+  "kv_heads": null,
+  "model_context_length": 1048576,
+  "kv_replicated_bytes_per_token": 0,
+  "kv_state_bytes": 0,
+  "served_repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "weights_gb": 510.3
+}
